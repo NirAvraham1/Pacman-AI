@@ -1,0 +1,12 @@
+﻿  AStar.cpp
+  Cell.cpp
+  CompareNodes.cpp
+  Edge.cpp
+  Ghost.cpp
+  main.cpp
+  Node.cpp
+  Pacman.cpp
+C:\Users\user\Desktop\Nir\Afeka\שנה ב\סמסטר קיץ\בינה מלאכותית\PACAMAN_AI\PACAMAN_NIR_AND_LIAD_AI\PAcman\Graphics\Graphics\Pacman.cpp(212,19): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\user\Desktop\Nir\Afeka\שנה ב\סמסטר קיץ\בינה מלאכותית\PACAMAN_AI\PACAMAN_NIR_AND_LIAD_AI\PAcman\Graphics\Graphics\Pacman.cpp(249,24): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  Generating Code...
+  Graphics.vcxproj -> C:\Users\user\Desktop\Nir\Afeka\שנה ב\סמסטר קיץ\בינה מלאכותית\PACAMAN_AI\PACAMAN_NIR_AND_LIAD_AI\PAcman\Graphics\Debug\Graphics.exe
